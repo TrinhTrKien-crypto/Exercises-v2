@@ -1,0 +1,14 @@
+function StudentCard() {
+    return (
+        <div className="card">
+            <img src="https://via.placeholder.com/100" alt="Avatar" />
+            <h2>Nguyễn Văn Minh</h2>
+            <p>Sinh viên năm 3</p>
+            
+            <label htmlFor="email">Email:</label>
+            <input type="email" id="email" />
+        </div>
+    );
+}
+
+export default StudentCard;
